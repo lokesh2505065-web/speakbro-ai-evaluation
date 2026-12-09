@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+learner_assessment_evaluation.json
+run_reading_evaluation_backup.py
